@@ -92,6 +92,7 @@ const en = {
     done: "Thanks. We will be in touch within one working day.",
     orEmail: "You can email",
     instead: "instead.",
+    google: "Find us on Google", review: "Leave us a review",
   },
   shell: {
     home: "Home",
@@ -199,6 +200,7 @@ const cy: Dict = {
     done: "Diolch. Byddwn ni mewn cysylltiad o fewn un diwrnod gwaith.",
     orEmail: "Gallwch chi e-bostio",
     instead: "yn lle hynny.",
+    google: "Dewch o hyd i ni ar Google", review: "Gadewch adolygiad i ni",
   },
   shell: {
     home: "Hafan",

@@ -15,6 +15,7 @@ export const businessSchema = {
   address: { "@type": "PostalAddress", addressLocality: site.base, addressRegion: site.region, addressCountry: "GB" },
   areaServed: ["Colwyn Bay", "Llanrwst", "Conwy Valley", "Llansannan", "Abergele", "Denbigh", "Conwy", "Llandudno", "North Wales"].map((name) => ({ "@type": "Place", name })),
   knowsLanguage: ["en", "cy"],
+  sameAs: [site.googleProfileUrl],
   founder: { "@id": `${site.url}/about#person` },
   knowsAbout: ["Web design", "Web development", "Local SEO", "Google Business Profile", "AI search optimisation", "Bilingual Welsh and English websites", "Community council websites"],
 };

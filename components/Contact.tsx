@@ -44,6 +44,11 @@ export default function Contact({ lang = "en" }: { lang?: Lang }) {
             <code>{site.email}</code>
             <button className="btn ghost" type="button" onClick={copy}>{copied ? c.copied : c.copy}</button>
           </div>
+          <p className="g-links">
+            <a href={site.googleProfileUrl} target="_blank" rel="noopener">{c.google}</a>
+            <span aria-hidden="true"> · </span>
+            <a href={site.googleReviewUrl} target="_blank" rel="noopener">{c.review}</a>
+          </p>
         </div>
         <form onSubmit={onSubmit}>
           <div className="row2">

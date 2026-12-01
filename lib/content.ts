@@ -15,6 +15,8 @@ export const site = {
   brand: "derivative media",
   tagline: "website development",
   email: "hello@derivativemedia.co.uk",
+  googleProfileUrl: "https://g.page/r/CVG2Mg_mPH0NEBM", // Google Business Profile
+  googleReviewUrl: "https://g.page/r/CVG2Mg_mPH0NEBM/review",
   companyNumber: "10508867", // Companies House; shown in the footer (Companies Act trading disclosure)
 };
 
