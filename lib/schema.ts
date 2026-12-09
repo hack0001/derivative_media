@@ -29,3 +29,16 @@ export const personSchema = {
   homeLocation: { "@type": "Place", name: "Colwyn Bay" },
   url: `${site.url}/about`,
 };
+
+// The site itself. Google uses WebSite name and alternateName as its main input
+// for the site name shown above results.
+export const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${site.url}/#website`,
+  name: "Derivative Media",
+  alternateName: ["Derivative Media Ltd", "derivativemedia.co.uk"],
+  url: `${site.url}/`,
+  inLanguage: ["en-GB", "cy"],
+  publisher: { "@id": `${site.url}/#business` },
+};
