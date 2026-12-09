@@ -1,6 +1,7 @@
 import type { Block } from "@/lib/blocks";
 import type { Lang } from "@/lib/i18n";
 import type { Pillar } from "@/lib/articles";
+import { site } from "@/lib/content";
 
 // The main pages that exist in both English and Welsh.
 // Welsh drafted for review: have a fluent speaker check before launch.
@@ -399,6 +400,7 @@ const about: Doc = {
     eyebrow: "About",
     lead: "I run Derivative Media from Colwyn Bay. You deal with me from the first call to the day your site goes live, and after.",
     blocks: [
+      { type: "p", text: site.summary },
       { type: "h2", text: "Local, and personal" },
       { type: "p", text: "I'm Tom Patel, a web developer based in Colwyn Bay. I've been writing code for a long time, and Derivative Media is where I now put it to work for businesses, councils and community groups across North Wales." },
       { type: "p", text: "I'm building the business one local project at a time. Recent work includes the bilingual [Llansannan Community Council website](/work/llansannan-community-council). If you have a project in mind, I'd be glad to hear from you." },
@@ -417,6 +419,7 @@ const about: Doc = {
     eyebrow: "Amdanaf",
     lead: "Rydw i'n rhedeg Derivative Media o Fae Colwyn. Rydych chi'n delio â fi o'r alwad gyntaf hyd at y diwrnod mae eich gwefan yn mynd yn fyw, a thu hwnt.",
     blocks: [
+      { type: "p", text: site.summaryCy },
       { type: "h2", text: "Lleol, a phersonol" },
       { type: "p", text: "Tom Patel ydw i, datblygwr gwe ym Mae Colwyn. Rydw i wedi bod yn ysgrifennu cod ers amser hir, a Derivative Media yw lle rydw i nawr yn ei roi ar waith i fusnesau, cynghorau a grwpiau cymunedol ar draws Gogledd Cymru." },
       { type: "p", text: "Rydw i'n adeiladu'r busnes un prosiect lleol ar y tro. Mae gwaith diweddar yn cynnwys gwefan ddwyieithog [Cyngor Cymuned Llansannan](/work/llansannan-community-council). Os oes gennych chi brosiect mewn golwg, byddwn i'n falch o glywed gennych chi." },

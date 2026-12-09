@@ -12,6 +12,11 @@ export const site = {
     role: "Founder & web developer",
     photo: "", // e.g. "/about/headshot.jpg" (put the file in public/about/)
   },
+  // The one sentence that says what the business is. Use it word for word on the
+  // About page, in structured data, llms.txt, the Google Business Profile and
+  // every social profile, so search engines and AI tools all see the same story.
+  summary: "Derivative Media is a web design and development studio in Colwyn Bay, North Wales, run by Tom Patel, building websites, bilingual Welsh and English sites, community council websites and local SEO for businesses, councils and charities.",
+  summaryCy: "Stiwdio dylunio a datblygu gwefannau ym Mae Colwyn, Gogledd Cymru, yw Derivative Media, dan ofal Tom Patel, sy'n adeiladu gwefannau, gwefannau dwyieithog Cymraeg a Saesneg, gwefannau cynghorau cymuned a SEO lleol i fusnesau, cynghorau ac elusennau.",
   brand: "derivative media",
   tagline: "website development",
   email: "hello@derivativemedia.co.uk",

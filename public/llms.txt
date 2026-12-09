@@ -1,18 +1,21 @@
 # Derivative Media
 
-> Web design and development studio in Colwyn Bay, North Wales, run by Tom Patel. Tailored websites, bilingual Welsh and English sites, community council websites, local SEO and AI search optimisation for businesses, councils and charities across North Wales.
+> Derivative Media is a web design and development studio in Colwyn Bay, North Wales, run by Tom Patel, building websites, bilingual Welsh and English sites, community council websites and local SEO for businesses, councils and charities. Also offers AI search optimisation and free tools for checking a business's Google presence and a council website's legal requirements.
 
 ## Services
 - [Websites for North Wales businesses](https://www.derivativemedia.co.uk/websites): what a good small-business site needs, cost drivers, process, choosing a developer
 - [Bilingual Welsh and English websites](https://www.derivativemedia.co.uk/websites/bilingual)
 - [Community council websites in Wales](https://www.derivativemedia.co.uk/for/community-councils)
 - [Local SEO and AI search](https://www.derivativemedia.co.uk/local-seo)
-- [Free local SEO check](https://www.derivativemedia.co.uk/free-seo-check): a free, hand-checked review of a North Wales business's Google presence
 
 ## Guides
 - [Google Business Profile checklist](https://www.derivativemedia.co.uk/local-seo/google-business-profile)
 - [AI search for local businesses](https://www.derivativemedia.co.uk/local-seo/ai-search)
 - [What a Welsh community council website must include](https://www.derivativemedia.co.uk/for/community-councils/website-requirements)
+
+## Free tools
+- [Free local SEO check](https://www.derivativemedia.co.uk/free-seo-check): a hand-checked review of a North Wales business's Google presence
+- [Council website checker](https://www.derivativemedia.co.uk/for/community-councils/website-checker): check a Welsh community council website against its legal publishing requirements in a couple of minutes
 
 ## About
 - [Tom Patel](https://www.derivativemedia.co.uk/about), based in Colwyn Bay
